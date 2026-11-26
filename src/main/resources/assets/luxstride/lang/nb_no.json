@@ -1,0 +1,18 @@
+{
+  "luxstride.command.status": "LuxStride har %s av %s lysmoduler aktivert.",
+  "luxstride.command.module.line": "%s — %s",
+  "luxstride.command.module.enabled": "Aktivert",
+  "luxstride.command.module.disabled": "Deaktivert",
+  "luxstride.command.module.lithium": "Aktivert med blokktilstandsoppslag fra Minecraft eller Lithium",
+  "luxstride.command.reason.invalid_config": "Deaktivert fordi konfigurasjonen ikke kunne leses",
+  "luxstride.command.reason.scalablelux": "Deaktivert fordi ScalableLux er lastet inn",
+  "luxstride.command.reason.starlight": "Deaktivert fordi Starlight er lastet inn",
+  "luxstride.command.reason.scalablelux_starlight": "Deaktivert fordi ScalableLux og Starlight er lastet inn",
+  "luxstride.command.stats.section_lookup": "Ugyldiggjøringer av seksjonsbufferen %s",
+  "luxstride.command.stats.state_opacity": "Lysoppdateringsrunder med raske blokktilstandsoppslag %s, med snarveier for tomme former %s",
+  "luxstride.command.stats.sky_columns": "Himmellysskanninger som hoppet over luftseksjoner %s, delvis fylte seksjoner %s, helt fylte seksjoner %s",
+  "luxstride.command.stats.nibble_access": "Oppdateringsrunder for lyslageret med raske lesinger av firebitsverdier %s",
+  "luxstride.command.stats.queues": "Tømminger av parkøen %s",
+  "luxstride.command.stats.block_sources": "Raske søk etter blokklyskilder %s",
+  "luxstride.command.reset": "LuxStride-statistikken er nullstilt."
+}

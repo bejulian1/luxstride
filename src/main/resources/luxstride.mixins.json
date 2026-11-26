@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "no.julian.luxstride.mixin",
+  "plugin": "no.julian.luxstride.config.LuxStrideMixinPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "DataLayerAccessor",
+    "PropagationStorageAccessor",
+    "LayerLightSectionStorageMixin",
+    "SkyPropagationInvoker",
+    "SkyStorageInvoker",
+    "ChunkSkyLightSourcesMixin",
+    "SkyLightEngineMixin",
+    "LightEngineQueueMixin",
+    "BlockLightEngineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

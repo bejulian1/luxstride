@@ -1,0 +1,46 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.17.21' }
+
+group = 'no.julian.luxstride'
+version = '0.1.0'
+repositories { mavenCentral() }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+}
+
+java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.compilerArgs += '-proc:none'
+}
+
+loom {
+    runs {
+        server {
+            runDir providers.gradleProperty('gameDir').getOrElse('build/run')
+            programArg 'nogui'
+            vmArgs '-Xms2G', '-Xmx4G', '-XX:ActiveProcessorCount=4', '-XX:+UseG1GC'
+            [scene:'l2-sky-flood', profile:'baseline', cycles:'16', warmup:'4', mode:'parity',
+             out:layout.buildDirectory.dir('manual').get().asFile.absolutePath].each { key, fallback ->
+                property("luxstride.bench.${key}", providers.gradleProperty(key).getOrElse(fallback))
+            }
+        }
+    }
+}
+
+tasks.register('oracleSelfCheck', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'no.julian.luxstride.bench.LightingOracle'
+    if (providers.gradleProperty('vectorDirectory').isPresent()) {
+        args providers.gradleProperty('vectorDirectory').get()
+    }
+}
+
+// --no-daemon can still fork a single-use daemon into a separate process group.
+def launchOwner = providers.gradleProperty('launchOwnerFile')
+tasks.named('runServer') {
+    if (launchOwner.isPresent()) {
+        doFirst { file(launchOwner.get()).text = ProcessHandle.current().pid().toString() }
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "luxstride.command.status": "LuxStride has %s of %s lighting modules enabled.",
+  "luxstride.command.module.line": "%s — %s",
+  "luxstride.command.module.enabled": "Enabled",
+  "luxstride.command.module.disabled": "Disabled",
+  "luxstride.command.module.lithium": "Enabled with vanilla or Lithium level chunk lookup",
+  "luxstride.command.reason.invalid_config": "Disabled because the configuration could not be read",
+  "luxstride.command.reason.scalablelux": "Disabled because ScalableLux is loaded",
+  "luxstride.command.reason.starlight": "Disabled because Starlight is loaded",
+  "luxstride.command.reason.scalablelux_starlight": "Disabled because ScalableLux and Starlight are loaded",
+  "luxstride.command.stats.section_lookup": "Section cache invalidations %s",
+  "luxstride.command.stats.state_opacity": "Light update batches with fast state lookups %s, with empty shape shortcuts %s",
+  "luxstride.command.stats.sky_columns": "Sky source scans that skipped air sections %s, partially seeded sections %s, fully seeded sections %s",
+  "luxstride.command.stats.nibble_access": "Lighting storage batches with fast nibble reads %s",
+  "luxstride.command.stats.queues": "Paired queue drains %s",
+  "luxstride.command.stats.block_sources": "Fast block light source scans %s",
+  "luxstride.command.reset": "LuxStride statistics reset."
+}

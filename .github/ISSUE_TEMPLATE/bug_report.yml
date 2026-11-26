@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a lighting defect, crash, compatibility issue or performance regression
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include Minecraft, LuxStride, Java, Fabric Loader and Fabric API versions, whether this is single-player, a client or a dedicated server, and relevant mods and versions.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the dimension, relevant blocks and actions, and whether the issue also occurs with LuxStride disabled.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Logs and diagnostics
+      description: Attach relevant logs, output of /luxstride modules, or benchmark results. Remove credentials and personal details.

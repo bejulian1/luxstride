@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "luxstride_bench",
+  "version": "0.1.0",
+  "name": "LuxStride Lighting Benchmark",
+  "environment": "server",
+  "mixins": [
+    "luxstride-bench.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

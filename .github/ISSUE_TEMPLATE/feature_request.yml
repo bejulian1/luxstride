@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to LuxStride
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: Describe the lighting task, compatibility need or workflow you want to improve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the behavior you would like and how to verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting examples or measurements
+      description: Share a representative setup, workload or before-and-after metric if available.
